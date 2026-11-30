@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [1.5.0] - 2026-11-30
+
+### Changed
+
+- Slack release notification now uses the organization reusable workflow
+
 ## [1.4.0] - 2026-02-21
 
 ### Changed
